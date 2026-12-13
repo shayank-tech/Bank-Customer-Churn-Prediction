@@ -1,0 +1,13 @@
+requirements = """streamlit==1.45.1
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+shap
+"""
+
+with open("requirements.txt", "w") as f:
+    f.write(requirements)
+
+print("requirements.txt created successfully!")
