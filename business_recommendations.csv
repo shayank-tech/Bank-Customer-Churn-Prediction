@@ -1,0 +1,9 @@
+Area,Recommendation
+Recommended Primary Model,Tuned Random Forest
+Primary Threshold,0.50
+Alternative Threshold,0.55
+Primary Objective,Maximize identification of potential churners
+Threshold 0.50,Captures 71.25% of actual churners
+Threshold 0.55,Captures 66.09% of actual churners with fewer false alarms
+Key Finding,Threshold selection creates a precision-recall trade-off
+Business Application,Prioritize high-risk customers for retention campaigns

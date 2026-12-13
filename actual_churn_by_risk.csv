@@ -1,0 +1,4 @@
+Risk_Level,Total_Customers,Actual_Churners,Actual_Churn_Rate
+Low Risk,901,34,3.77
+Medium Risk,728,129,17.72
+High Risk,371,244,65.77

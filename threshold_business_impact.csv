@@ -1,0 +1,3 @@
+Threshold,Customers_Flagged,Actual_Churners_Captured,False_Alarms,Missed_Churners,Churn_Capture_Percentage
+0.5,536,290,246,117,71.25307125307125
+0.55,443,269,174,138,66.09336609336609
