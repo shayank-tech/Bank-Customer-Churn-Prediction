@@ -1,0 +1,29 @@
+# Jupyter files
+.ipynb_checkpoints/
+
+# Python files
+__pycache__/
+*.pyc
+
+# Virtual environments and secrets
+.venv/
+venv/
+.env
+
+# Logs
+*.log
+streamlit_log.txt
+
+# Ignore original root-level duplicates
+/*.ipynb
+/*.csv
+/*.svg
+/*.pkl
+
+# System files
+.DS_Store
+
+
+# Unified Mentor datasets - keep local until sharing permission is confirmed
+/data/*.csv
+/bank_churn_dashboard/European_Bank.csv
